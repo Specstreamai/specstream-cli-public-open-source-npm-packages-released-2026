@@ -1,0 +1,51 @@
+name,ecosystem,category,org,year,updated,repo,source
+croncat-sdk-factory,Cargo,Rust Crates,CronCats,2023,2023-09-25,https://github.com/CronCats/cw-croncat,https://crates.io/crates/croncat-sdk-factory
+croncat-sdk-manager,Cargo,Rust Crates,CronCats,2023,2023-09-25,https://github.com/CronCats/cw-croncat,https://crates.io/crates/croncat-sdk-manager
+croncycle,Cargo,Development tools,GreyElaina,2024,2024-04-15,https://github.com/GreyElaina/croncycle-rs,https://crates.io/crates/croncycle
+cronscheduler,Cargo,Concurrency,davidelistello,2026,2026-02-14,https://github.com/davidelistello/cronscheduler,https://crates.io/crates/cronscheduler
+cronspeak,Cargo,No standard library,trananhtung,2026,2026-06-22,https://github.com/trananhtung/cronspeak,https://crates.io/crates/cronspeak
+crontab-rs,Cargo,Rust Crates,quinnjr,2026,2026-09-15,https://github.com/quinnjr/crontab-rs,https://crates.io/crates/crontab-rs
+cros-libva,Cargo,Rust Crates,chromeos,2023,2024-12-06,https://github.com/chromeos/cros-libva,https://crates.io/crates/cros-libva
+cross-sandbox,Cargo,Rust Crates,wei,2026,2026-06-17,https://github.com/wei/cross-sandbox,https://crates.io/crates/cross-sandbox
+crossbeam-hashtable,Cargo,Rust Crates,,2018,2018-09-08,,https://crates.io/crates/crossbeam-hashtable
+crossbeam-stack,Cargo,Rust Crates,,2018,2018-09-08,,https://crates.io/crates/crossbeam-stack
+crossbundle-derive,Cargo,Rust Crates,dodorare,2022,2022-02-21,https://github.com/dodorare/crossbow,https://crates.io/crates/crossbundle-derive
+crossfire-utils,Cargo,Concurrency,frostyplanet,2026,2026-10-17,https://github.com/frostyplanet/crossfire-rs,https://crates.io/crates/crossfire-utils
+crosstermine,Cargo,Command line utilities,nomissbowling,2024,2024-03-15,https://github.com/nomissbowling/crosstermine,https://crates.io/crates/crosstermine
+crosup-tui,Cargo,Command line utilities,tsirysndr,2023,2023-06-14,https://github.com/tsirysndr/crosup,https://crates.io/crates/crosup-tui
+crowbook,Cargo,Command line utilities,crowdagger,2016,2026-02-16,https://github.com/crowdagger/crowbook,https://crates.io/crates/crowbook
+crows-utils,Cargo,Rust Crates,drogus,2024,2024-03-24,https://github.com/drogus/crows,https://crates.io/crates/crows-utils
+crows-worker,Cargo,Rust Crates,drogus,2024,2024-03-24,https://github.com/drogus/crows,https://crates.io/crates/crows-worker
+crowsi-windows-custody-provider,Cargo,Rust Crates,crowsi net,2026,2026-10-19,https://github.com/crowsi-net/credential-custody,https://crates.io/crates/crowsi-windows-custody-provider
+crox-rs,Cargo,Rust Crates,,2020,2020-06-28,,https://crates.io/crates/crox-rs
+crt-sh,Cargo,Rust Crates,sintemal,2022,2022-02-28,https://github.com/sintemal/crt-sh.git,https://crates.io/crates/crt-sh
+crtx-reflect,Cargo,Data structures,0ryant,2026,2026-12-02,https://github.com/0ryant/cortex,https://crates.io/crates/crtx-reflect
+crucible-chess,Cargo,Command line utilities,sb2bg,2026,2026-07-11,https://github.com/sb2bg/crucible,https://crates.io/crates/crucible-chess
+crucible-codegen-kotlin,Cargo,Development tools,Operation Leyline,2026,2026-12-02,https://github.com/Operation-Leyline/crucible,https://crates.io/crates/crucible-codegen-kotlin
+crucible-codegen-python,Cargo,Development tools,Operation Leyline,2026,2026-12-02,https://github.com/Operation-Leyline/crucible,https://crates.io/crates/crucible-codegen-python
+crudcrate,Cargo,Database interfaces,evanjt,2025,2026-09-24,https://github.com/evanjt/crudcrate,https://crates.io/crates/crudcrate
+crumbkit-durable,Cargo,Filesystem,crumbkit,2026,2026-12-05,https://github.com/crumbkit/crumbkit,https://crates.io/crates/crumbkit-durable
+crumbkit-usage,Cargo,Command line interface,crumbkit,2026,2026-12-05,https://github.com/crumbkit/crumbkit,https://crates.io/crates/crumbkit-usage
+crusadertest1,Cargo,Rust Crates,,2015,2015-12-11,,https://crates.io/crates/crusadertest1
+cruses-ratatui,Cargo,Rust Crates,aymanbagabas,2026,2026-05-25,https://github.com/aymanbagabas/cruses,https://crates.io/crates/cruses-ratatui
+crush,Cargo,Rust Crates,ChrisMacNaughton,2016,2016-07-21,https://github.com/ChrisMacNaughton/crush.git,https://crates.io/crates/crush
+crush-notebook-core,Cargo,Data structures,nixpt,2026,2026-10-31,https://github.com/nixpt/crush-notebook,https://crates.io/crates/crush-notebook-core
+crush-notebook-kernel,Cargo,Command line utilities,nixpt,2026,2026-10-31,https://github.com/nixpt/crush-notebook,https://crates.io/crates/crush-notebook-kernel
+crush-plugin-example,Cargo,Rust Crates,nixpt,2026,2026-12-03,https://github.com/nixpt/crush-ast,https://crates.io/crates/crush-plugin-example
+crust_shared_domain,Cargo,Rust Crates,,2026,2026-05-14,,https://crates.io/crates/crust_shared_domain
+crustywad,Cargo,Game development,masriamir,2026,2026-08-26,https://github.com/masriamir/crustywad,https://crates.io/crates/crustywad
+crux,Cargo,Rust Crates,ryo33,2016,2016-11-04,https://github.com/ryo33/crux,https://crates.io/crates/crux
+crux_platform,Cargo,Rust Crates,redbadger,2022,2026-06-08,https://github.com/redbadger/crux/,https://crates.io/crates/crux_platform
+crux-plugin,Cargo,Asynchronous,89jobrien,2026,2026-10-21,https://github.com/89jobrien/crux,https://crates.io/crates/crux-plugin
+cruxi-breaker,Cargo,Rust Crates,cruxiple,2026,2026-04-27,https://gitlab.com/cruxiple/cruxi,https://crates.io/crates/cruxi-breaker
+cruxi-skywalking,Cargo,Rust Crates,cruxiple,2026,2026-04-27,https://gitlab.com/cruxiple/cruxi,https://crates.io/crates/cruxi-skywalking
+cruxx-plugin,Cargo,Asynchronous,89jobrien,2026,2026-05-18,https://github.com/89jobrien/cruxx,https://crates.io/crates/cruxx-plugin
+crx-manifest-parser,Cargo,Data structures,theluckystrike,2026,2026-08-14,https://github.com/theluckystrike/zovo,https://crates.io/crates/crx-manifest-parser
+cry,Cargo,Rust Crates,tiannian,2021,2021-11-09,https://github.com/tiannian/libcry,https://crates.io/crates/cry
+crypt_guard_service,Cargo,Rust Crates,mm9942,2026,2026-09-27,https://github.com/mm9942/crypt_guard,https://crates.io/crates/crypt_guard_service
+crypt3_rs,Cargo,Cryptography,imgurbot12,2025,2025-08-13,https://github.com/imgurbot12/crypt3,https://crates.io/crates/crypt3_rs
+cryptape-sm,Cargo,Rust Crates,,2019,2019-09-03,,https://crates.io/crates/cryptape-sm
+cryptix,Cargo,No standard library,M4tsuri,2023,2023-06-18,https://github.com/M4tsuri/Cryptix,https://crates.io/crates/cryptix
+cryptix-ecc,Cargo,No standard library,M4tsuri,2023,2023-06-18,https://github.com/M4tsuri/Cryptix,https://crates.io/crates/cryptix-ecc
+crypto-bigint-asm,Cargo,Rust Crates,,2025,2025-05-20,,https://crates.io/crates/crypto-bigint-asm
+crypto-pay-api,Cargo,API bindings,escwxyz,2025,2026-08-14,https://github.com/escwxyz/cypto-pay-api,https://crates.io/crates/crypto-pay-api
